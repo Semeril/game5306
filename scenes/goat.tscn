@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://ba3pted26okko"]
+
+[ext_resource type="Script" uid="uid://d16t2gof605h7" path="res://scripts/goat.gd" id="1_er772"]
+[ext_resource type="Texture2D" uid="uid://bp60r7bxlyuac" path="res://assets/characters/goat.png" id="1_r7g3o"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mty17"]
+size = Vector2(19, 20)
+
+[node name="Goat" type="CharacterBody2D" unique_id=1008727994]
+script = ExtResource("1_er772")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=597292046]
+texture = ExtResource("1_r7g3o")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2018651795]
+position = Vector2(-4, 6)
+shape = SubResource("RectangleShape2D_mty17")
+one_way_collision = true
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=2078788369]
+zoom = Vector2(3.42, 3.42)

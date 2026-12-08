@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://8tr6p4s3ihxy"]
+
+[ext_resource type="PackedScene" uid="uid://ba3pted26okko" path="res://scenes/goat.tscn" id="1_h2nq7"]
+[ext_resource type="PackedScene" uid="uid://cypu40m7jc21w" path="res://scenes/rock_fragment.tscn" id="2_mb7d2"]
+
+[node name="Ascending" type="Node2D" unique_id=1166071759]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1913562249]
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0.42745098, 0.45882353, 0.5529412, 1)
+
+[node name="Goat" parent="." unique_id=1008727994 instance=ExtResource("1_h2nq7")]
+position = Vector2(571, 376)
+
+[node name="rock_fragment" parent="." unique_id=135936327 instance=ExtResource("2_mb7d2")]
+position = Vector2(567, 394)
