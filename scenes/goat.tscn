@@ -3,18 +3,37 @@
 [ext_resource type="Script" uid="uid://d16t2gof605h7" path="res://scripts/goat.gd" id="1_er772"]
 [ext_resource type="Texture2D" uid="uid://bp60r7bxlyuac" path="res://assets/characters/goat.png" id="1_r7g3o"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_mty17"]
-size = Vector2(19, 20)
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_er772"]
+radius = 1.0
+height = 18.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0lcdt"]
+size = Vector2(20, 13)
 
 [node name="Goat" type="CharacterBody2D" unique_id=1008727994]
+z_index = 1
+collision_mask = 2
 script = ExtResource("1_er772")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=597292046]
+position = Vector2(-1, -1)
 texture = ExtResource("1_r7g3o")
+offset = Vector2(4, -3)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2018651795]
-position = Vector2(-4, 6)
-shape = SubResource("RectangleShape2D_mty17")
+[node name="hoofs" type="CollisionShape2D" parent="." unique_id=2018651795]
+position = Vector2(-1, 11)
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_er772")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=2078788369]
-zoom = Vector2(3.42, 3.42)
+position = Vector2(-1, 5)
+limit_enabled = false
+position_smoothing_enabled = true
+
+[node name="body" type="Area2D" parent="." unique_id=459312460]
+position = Vector2(-1, 5)
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="body" unique_id=458820493]
+position = Vector2(0, -4)
+shape = SubResource("RectangleShape2D_0lcdt")

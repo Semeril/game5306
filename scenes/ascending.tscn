@@ -11,7 +11,23 @@ offset_bottom = 648.0
 color = Color(0.42745098, 0.45882353, 0.5529412, 1)
 
 [node name="Goat" parent="." unique_id=1008727994 instance=ExtResource("1_h2nq7")]
-position = Vector2(571, 376)
+position = Vector2(573, 371)
 
 [node name="rock_fragment" parent="." unique_id=135936327 instance=ExtResource("2_mb7d2")]
 position = Vector2(567, 394)
+
+[node name="rock_fragment2" parent="." unique_id=1753594606 instance=ExtResource("2_mb7d2")]
+position = Vector2(598, 394)
+
+[node name="rock_fragment3" parent="." unique_id=1758728029 instance=ExtResource("2_mb7d2")]
+position = Vector2(628, 394)
+
+[node name="rock_fragment4" parent="." unique_id=1385365210 instance=ExtResource("2_mb7d2")]
+position = Vector2(652.7633, 402.89026)
+rotation = 0.64751714
+
+[node name="rock_fragment5" parent="." unique_id=1935929061 instance=ExtResource("2_mb7d2")]
+position = Vector2(691, 423)
+
+[node name="rock_fragment6" parent="." unique_id=2041420037 instance=ExtResource("2_mb7d2")]
+position = Vector2(653, 448)
