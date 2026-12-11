@@ -6,7 +6,8 @@
 [node name="Ascending" type="Node2D" unique_id=1166071759]
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1913562249]
-offset_right = 1152.0
+offset_left = 25.650208
+offset_right = 1177.6501
 offset_bottom = 648.0
 color = Color(0.42745098, 0.45882353, 0.5529412, 1)
 
@@ -18,6 +19,12 @@ position = Vector2(567, 394)
 
 [node name="rock_fragment2" parent="." unique_id=1753594606 instance=ExtResource("2_mb7d2")]
 position = Vector2(598, 394)
+
+[node name="rock_fragment7" parent="." unique_id=1305615834 instance=ExtResource("2_mb7d2")]
+position = Vector2(585.7431, 394.2215)
+
+[node name="rock_fragment8" parent="." unique_id=931377207 instance=ExtResource("2_mb7d2")]
+position = Vector2(614.0226, 394.14764)
 
 [node name="rock_fragment3" parent="." unique_id=1758728029 instance=ExtResource("2_mb7d2")]
 position = Vector2(628, 394)
